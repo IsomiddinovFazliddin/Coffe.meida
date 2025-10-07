@@ -1,0 +1,76 @@
+@media (max-width: 480px) {
+  header {
+    height: 135vh;
+  }
+  nav .container {
+    padding: 10px 20px;
+  }
+  nav ul {
+    display: none;
+  }
+  nav .hamburger {
+    display: block;
+  }
+  nav .btns {
+    display: none;
+  }
+  .hero .container {
+    padding: 50px 20px;
+  }
+  .hero h1 {
+    font-size: 50px;
+  }
+  .hero button {
+    top: 550px;
+  }
+  .aboutSection .container {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 40px 20px;
+    gap: 20px;
+  }
+  .aboutSection .aboutInfo {
+    width: 100%;
+  }
+  .aboutSection .image {
+    width: 100%;
+  }
+  .featureSection .container {
+    padding: 40px 20px;
+  }
+  .featureSection .card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .featureSection .box {
+    width: 100%;
+  }
+  .featureSection hr {
+    display: block;
+    width: 100%;
+  }
+  .menuSection .container {
+    padding: 40px 20px;
+  }
+  .menuSection .card {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .menuSection .box {
+    width: 100%;
+  }
+  footer .container {
+    padding: 40px 20px;
+  }
+  footer .card {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  footer .box {
+    width: 100%;
+  }
+}

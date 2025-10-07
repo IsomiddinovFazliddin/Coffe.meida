@@ -1,0 +1,437 @@
+@import url("https://fonts.googleapis.com/css2?family=Lobster&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --Labster: "Lobster", sans-serif;
+  --Rubik: "Rubik", sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+header {
+  background-image: url(../imgs/hero.png);
+  background-position: center;
+  background-size: cover;
+  min-height: 100vh;
+}
+nav .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+nav ul a {
+  text-decoration: none;
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 20px;
+  color: #ffffff;
+  transition: all 0.3s ease-in-out;
+}
+nav ul a:hover {
+  color: #f39c11;
+}
+nav .btns {
+  display: flex;
+  gap: 20px;
+}
+nav button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #5e5c57;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+nav button i {
+  font-size: 18px;
+  color: #ffffff;
+  transition: all 0.3s ease-in-out;
+}
+nav button:hover {
+  background-color: #5e5c57bd;
+}
+nav button:hover i {
+  color: #ffffffa8;
+}
+nav .hamburger {
+  display: none;
+}
+nav .hamburger i {
+  color: #ffffff;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+/* ---hero------- */
+.hero .container {
+  text-align: center;
+  position: relative;
+  padding: 50px 0;
+}
+.hero h1 {
+  font-family: var(--Labster);
+  font-weight: 400;
+  font-size: 90px;
+  line-height: 100%;
+  color: #ffffff;
+}
+.hero button {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #f39c11;
+  border: none;
+  top: 450px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.hero button i {
+  color: white;
+  font-size: 18px;
+}
+.hero button:hover {
+  background-color: #f19500c4;
+}
+/* aboutSection */
+.aboutSection {
+  background-color: #fff4d8;
+}
+.aboutSection .container {
+  padding: 40px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.aboutSection .aboutInfo {
+  width: 45%;
+}
+.aboutSection .aboutInfo h2 {
+  font-family: var(--Labster);
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 50px;
+  color: #0d1015;
+  margin-bottom: 20px;
+}
+.aboutSection .aboutInfo p {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 26px;
+  color: #555555;
+  letter-spacing: -0.33px;
+  margin-bottom: 40px;
+}
+.aboutSection .image {
+  width: 45%;
+}
+.aboutSection .image img {
+  width: 100%;
+}
+.aboutSection button {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 20px;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 15px 30px;
+  background-color: #f39c11;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.aboutSection button:hover {
+  background-color: #f19500c4;
+}
+/* featureSection */
+.featureSection {
+  background-color: #3d210c;
+}
+.featureSection .container {
+  text-align: center;
+  padding: 40px 0;
+}
+.featureSection h2 {
+  font-family: var(--Labster);
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 50px;
+  color: #fff4d8;
+  margin-bottom: 20px;
+}
+.featureSection .card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.featureSection .box {
+  width: 22%;
+}
+.featureSection .box h3 {
+  font-family: var(--Rubik);
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 40px;
+  letter-spacing: -0.33px;
+  color: #fff4d8;
+}
+.featureSection .box p {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: -0.33px;
+  color: #fff4d8;
+  margin-top: 20px;
+}
+.featureSection hr {
+  display: none;
+}
+/* menuSection */
+.menuSection {
+  background-color: #fff4d8;
+}
+.menuSection .container {
+  padding: 40px 0;
+  text-align: center;
+}
+.menuSection h2 {
+  font-family: var(--Labster);
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 50px;
+  color: #0d1015;
+  margin-bottom: 50px;
+}
+.menuSection .card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.menuSection .box {
+  width: 30%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 20px;
+}
+.menuSection .box img {
+  width: 95%;
+}
+.menuSection .boxInfo {
+  text-align: left;
+  margin-top: 10px;
+}
+.menuSection .boxInfo h3 {
+  font-family: var(--Rubik);
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 40px;
+  letter-spacing: -0.33px;
+  color: #0d1015;
+}
+.menuSection .boxInfo span {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: -0.33px;
+  color: #555555;
+}
+.menuSection .boxInfo span i {
+  color: #f39c11;
+  margin-right: 5px;
+}
+.menuSection .boxInfo p {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 25px;
+  letter-spacing: -0.33px;
+  color: #555555;
+}
+.menuSection .price {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  align-items: center;
+}
+.menuSection .price h4 {
+  font-family: var(--Rubik);
+  font-weight: 700;
+  font-size: 30px;
+  line-height: 40px;
+  letter-spacing: -0.33px;
+  color: #0d1015;
+}
+.menuSection .price button {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: -0.33px;
+  color: #0d1015;
+  color: #f39c11;
+  border: 1px solid #f39c11;
+  border-radius: 10px;
+  padding: 10px 20px;
+  background-color: #ffffff;
+  display: flex;
+  gap: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.menuSection .price button:hover {
+  background-color: #f39c11;
+  color: white;
+}
+.menuSection .row {
+  text-align: right;
+  margin-bottom: 20px;
+}
+.menuSection .row button {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: -0.33px;
+  color: #ffffff;
+  background-color: #f39c11;
+  border: none;
+  border-radius: 10px;
+  padding: 15px 25px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+.menuSection .row button:hover {
+  background-color: #f19500c4;
+}
+/* footer */
+footer {
+  background-color: #3d210c;
+}
+footer .container {
+  padding: 40px 0;
+}
+footer .card {
+  display: flex;
+  justify-content: space-between;
+}
+footer .box {
+  width: 30%;
+}
+footer .box p {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 20px;
+  letter-spacing: -0.33px;
+  color: #fff4d8;
+  margin-top: 20px;
+}
+footer .icons {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+footer .icons i {
+  color: #fff4d8;
+  font-size: 20px;
+  cursor: pointer;
+}
+footer .box h3 {
+  font-family: var(--Rubik);
+  font-weight: 600;
+  font-size: 25px;
+  line-height: 100%;
+  letter-spacing: -0.33px;
+  color: #fff4d8;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+footer .box h5 {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: -0.33px;
+  color: #fff4d8;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  cursor: pointer;
+}
+footer form {
+  display: grid;
+  gap: 10px;
+}
+footer form input {
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: -0.33px;
+  color: #dadada;
+  border: none;
+}
+footer form input:focus {
+  outline: none;
+}
+footer form button {
+  padding: 8px 10px;
+  border-radius: 10px;
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: -0.33px;
+  color: #ffffff;
+  background-color: #f39c11;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+footer form button:hover {
+  background-color: #f19500c4;
+}
+footer form i {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: -0.33px;
+  color: #fff4d8;
+  margin-top: 10px;
+}
+footer hr {
+  margin: 40px 0 20px 0;
+}
+footer .row {
+  text-align: center;
+}
+footer .row h6 {
+  font-family: var(--Rubik);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: -0.33px;
+  color: #fff4d8;
+}
